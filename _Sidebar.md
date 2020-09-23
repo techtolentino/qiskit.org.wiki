@@ -1,14 +1,17 @@
 ## Overview
-- [Welcome](https://test.com)
-- [About Qiskit](https://test.com)
-- [Code of conduct](https://test.com)
+- [Welcome]()
+- [About Qiskit]()
+- [Code of conduct]()
+
+## Project team
+- [Onboarding]()
 
 ## For Designers
-- [Figma main file](https://test.com)
-- [Carbon Vue Library](https://test.com)
+- [Figma main file]()
+- [Carbon Vue Library]()
 
 ## For Development
-- [Getting started](https://test.com)
-- [Technologies](https://test.com)
-- [Review process](https://test.com)
-- [Working with design](https://test.com)
+- [Getting started]()
+- [Technologies]()
+- [Review process]()
+- [Working with design]()
