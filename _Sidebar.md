@@ -1,17 +1,14 @@
 ## Overview
-- [Link to a section a](https://test.com)
-- [Link to a section b](https://test.com)
-- [Link to a section c](https://test.com)
-- [Link to a section d](https://test.com)
+- [Welcome](https://test.com)
+- [About Qiskit](https://test.com)
+- [Code of conduct](https://test.com)
 
 ## For Designers
-- [Link to a section a](https://test.com)
-- [Link to a section b](https://test.com)
-- [Link to a section c](https://test.com)
-- [Link to a section d](https://test.com)
+- [Figma main file](https://test.com)
+- [Carbon Vue Library](https://test.com)
 
 ## For Development
-- [Link to a section a](https://test.com)
-- [Link to a section b](https://test.com)
-- [Link to a section c](https://test.com)
-- [Link to a section d](https://test.com)
+- [Getting started](https://test.com)
+- [Technologies](https://test.com)
+- [Review process](https://test.com)
+- [Working with design](https://test.com)
