@@ -5,6 +5,7 @@
 
 ## Project team
 - [Onboarding]()
+- [Agile practices]()
 
 ## For Designers
 - [Figma main file]()
