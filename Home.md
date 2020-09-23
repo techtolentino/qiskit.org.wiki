@@ -1,1 +1,1 @@
-Welcome to the qiskit.org wiki!
+Welcome to qiskit.org
