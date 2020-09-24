@@ -1,5 +1,5 @@
 ## Overview
-- [Welcome](https://github.com/techtolentino/qiskit.org/wiki/Welcome)
+- [Welcome](https://github.com/techtolentino/qiskit.org/wiki)
 - [About Qiskit](https://github.com/techtolentino/qiskit.org/wiki/About-qiskit)
 - [Code of conduct](https://github.com/Qiskit/qiskit.org/blob/master/CODE_OF_CONDUCT.md)
 
