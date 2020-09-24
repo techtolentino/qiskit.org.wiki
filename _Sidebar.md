@@ -6,7 +6,7 @@
 ## Team Info
 - [Onboarding](https://github.com/techtolentino/qiskit.org/wiki/Onboarding-checklist)
 - [Agile practices](https://github.com/techtolentino/qiskit.org/wiki/Agile-practices)
-- [The broader team]()
+- [The broader team](https://github.com/techtolentino/qiskit.org/wiki/The-Broader-Team)
 
 ## For Designers
 - [Figma main file](https://github.com/techtolentino/qiskit.org/wiki/Figma-main-file)
