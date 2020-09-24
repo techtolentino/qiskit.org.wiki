@@ -3,7 +3,7 @@
 <br/>
 <br/>
 
-## Welcome 
+## Welcome to Qiskit
 
 Thank you for checking out the qiskit.org project.
 
