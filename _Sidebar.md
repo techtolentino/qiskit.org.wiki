@@ -1,10 +1,10 @@
 ## Overview
 - [Welcome](https://github.com/techtolentino/qiskit.org/wiki/Welcome)
-- [About Qiskit]()
+- [About Qiskit](https://github.com/techtolentino/qiskit.org/wiki/About-qiskit)
 - [Code of conduct]()
 
 ## Project team
-- [Onboarding]()
+- [Onboarding](https://github.com/techtolentino/qiskit.org/wiki/Onboarding-checklist)
 - [Agile practices]()
 
 ## For Designers
