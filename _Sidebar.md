@@ -8,7 +8,7 @@
 - [Agile practices](https://github.com/techtolentino/qiskit.org/wiki/Agile-practices)
 
 ## For Designers
-- [Figma main file]()
+- [Figma main file](https://github.com/techtolentino/qiskit.org/wiki/Figma-main-file)
 - [Carbon Vue Library]()
 
 ## For Development
