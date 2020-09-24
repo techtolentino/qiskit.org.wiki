@@ -1,3 +1,8 @@
+<img src="https://qiskit.org/images/qiskit-new-logo-purple.svg" width="280"/>
+
+<br/>
+<br/>
+
 ## Welcome 
 
 Thank you for checking out the qiskit.org project.
