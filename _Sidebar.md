@@ -1,5 +1,5 @@
 ## Overview
-- [Welcome](/welcome)
+- [Welcome](https://github.com/techtolentino/qiskit.org/wiki/Welcome)
 - [About Qiskit]()
 - [Code of conduct]()
 
